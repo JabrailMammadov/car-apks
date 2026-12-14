@@ -1,5 +1,5 @@
 {
-  "version": "6.0",
-  "apk": "https://github.com/JabrailMammadov/car-apks/releases/download/v6.0/JMsCar-6_0.apk",
-  "notes": "Video duzelisi + sukan duymeleri + Google xerite + update"
+  "version": "6.1",
+  "apk": "https://raw.githubusercontent.com/JabrailMammadov/car-apks/main/JMsCar-6_1.apk",
+  "notes": "Ses modeli qaytarildi (coxdilli Whisper) + wake/on-qizdirma testi + video duzelisi"
 }
